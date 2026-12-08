@@ -1,0 +1,18 @@
+# Data processing
+pandas
+numpy
+
+# Data visualization
+matplotlib
+seaborn
+
+# Natural language processing
+nltk
+spacy
+
+# Machine learning and text mining
+scikit-learn
+
+# Jupyter notebooks
+jupyter
+ipykernel
